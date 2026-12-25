@@ -13,7 +13,8 @@ Excel, Power BI
 - PlantainCasa_Data (1).xlsx : data used
 ## Screenshots
 ###Page1
-<img width="603" height="346" alt="image" src="https://github.com/user-attachments/assets/b80686e1-66f4-4ce9-869d-1fe27d2e7e15" />
+<img width="607" height="341" alt="image" src="https://github.com/user-attachments/assets/ca0c4a52-3421-4df7-b4de-dfb7758d4ad4" />
+
 
 ###Page2
 <img width="605" height="363" alt="image" src="https://github.com/user-attachments/assets/673cd3ec-6ed4-426b-8891-ace351f510db" />
